@@ -1,6 +1,7 @@
 ul {
   padding-left: 1rem;
 }
+
 li {
   margin-bottom: 1rem;
 }
@@ -20,25 +21,31 @@ li {
   gap: 3px;
   padding: 5px;
 }
+
 .container div {
   background-color: white;
   padding: 10px;
 }
+
 .container div.header {
   grid-area: header;
   text-align: center;
 }
+
 .container div.menu {
   grid-area: menu;
 }
+
 .container div.content {
   grid-area: content;
 }
+
 .container div.footer {
   grid-area: footer;
-  text-align: center;  
+  text-align: center;
 }
-.copyright{
+
+.copyright {
   font-size: 14px;
   color: #706b65;
 }
