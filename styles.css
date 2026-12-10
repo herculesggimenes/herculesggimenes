@@ -1,3 +1,7 @@
+html {
+  background-color: #659fc38c;
+}
+
 ul {
   padding-left: 1rem;
 }
@@ -9,23 +13,18 @@ li {
 .me {
   width: 260px;
   margin-bottom: 1.5rem;
+  align-self: center;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
 }
 
 .container {
-  display: grid;
-  grid-template-areas:
-    "header header"
-    "menu content"
-    "footer footer";
-  grid-template-columns: 1fr 3fr;
-  gap: 3px;
-  padding: 5px;
-}
-
-.container div {
-  background-color: white;
   padding: 10px;
 }
+
 
 .container div.header {
   grid-area: header;
