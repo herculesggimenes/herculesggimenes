@@ -198,9 +198,28 @@ a:hover {
     margin: .25rem 0 0;
 }
 
-.writing-meta {
+.writing-meta,
+.writing-article figcaption {
     color: var(--muted);
     font-size: .9rem;
+}
+
+.writing-article blockquote {
+    margin: 1.1em 0 1.1em 1.25em;
+}
+
+.writing-article figure {
+    margin: 1.5rem 0;
+}
+
+.writing-article img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.writing-article pre {
+    overflow-x: auto;
 }
 
 
